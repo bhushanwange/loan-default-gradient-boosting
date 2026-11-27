@@ -1,0 +1,33 @@
+loan_id,annual_income,loan_amount,credit_score,dti_ratio,emp_years,loan_purpose,loan_default
+L001,32000,15000,580,38.5,1,Debt Consolidation,1
+L002,85000,18000,740,14.2,8,Home Improvement,0
+L003,45000,20000,610,34.0,2,Small Business,1
+L004,92000,22000,765,12.8,10,Car,0
+L005,29000,14000,550,41.0,1,Personal,1
+L006,68000,16000,695,21.5,5,Debt Consolidation,0
+L007,38000,19000,590,36.2,2,Small Business,1
+L008,78000,15000,720,16.5,7,Home Improvement,0
+L009,34000,17000,575,39.8,1,Personal,1
+L010,96000,25000,780,11.0,12,Car,0
+L011,41000,18500,605,33.4,3,Debt Consolidation,1
+L012,72000,14500,710,18.0,6,Home Improvement,0
+L013,27500,13000,540,42.5,0,Personal,1
+L014,88000,21000,755,13.5,9,Car,0
+L015,49000,21500,625,31.0,2,Small Business,1
+L016,64000,15500,685,22.0,5,Debt Consolidation,0
+L017,36000,16500,585,37.1,1,Personal,1
+L018,81000,19500,735,15.4,8,Home Improvement,0
+L019,43000,19000,615,35.0,3,Small Business,1
+L020,94000,23000,770,12.1,11,Car,0
+L021,31000,,565,40.2,1,Debt Consolidation,1
+L022,70000,16000,705,19.2,6,Home Improvement,0
+L023,47000,20500,630,30.5,3,Small Business,1
+L024,83000,17500,745,14.8,7,Car,0
+L025,35000,15500,,38.0,2,Personal,1
+L026,66000,14000,690,20.4,5,Debt Consolidation,0
+L027,39500,18000,595,35.8,2,Small Business,1
+L028,90000,20000,760,13.0,9,Home Improvement,0
+L029,44000,17500,620,32.2,3,Debt Consolidation,1
+L030,75000,16500,715,17.6,6,Car,0
+L031,33000,16000,570,39.0,1,Personal,1
+L032,86000,19000,750,14.0,8,Home Improvement,0
